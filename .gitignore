@@ -1,0 +1,5 @@
+# Ignore the configuration file for Codex
+.codex/config.toml
+
+# Environment variables
+.env
